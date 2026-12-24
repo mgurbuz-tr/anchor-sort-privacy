@@ -14,6 +14,14 @@ please mention your device model and iOS version.
 
 Stuck? Undo, the hint, the extra spot and the tugboat are at the bottom of the screen. They unlock as you play.
 
+## "No connection"
+
+The game needs an internet connection. If this window opens, your voyage waits and nothing is lost:
+
+- Check Wi-Fi or cellular data, and that airplane mode is off.
+- Cellular data may be off for this game only: iOS Settings › Apps › Anchor Sort › Cellular Data (called Mobile Data in some countries).
+- Tap **Try again**. The window closes by itself as soon as the connection is back.
+
 ## No Ads
 
 - To buy it: open the gear on the main menu and tap the crossed-out film icon.
@@ -43,6 +51,14 @@ modelini ve iOS sürümünü yaz.
 4. Güverteyi boşaltınca sefer biter.
 
 Takıldın mı? Geri alma, ipucu, ek yer ve römorkör ekranın altında. Oynadıkça açılırlar.
+
+## "No connection" penceresi
+
+Oyun internet bağlantısı ister. Bu pencere açılırsa seferin bekler, hiçbir şey kaybolmaz:
+
+- Wi-Fi'yi ya da mobil veriyi, uçak modunun kapalı olduğunu kontrol et.
+- Mobil veri yalnız bu oyun için kapalı olabilir: iOS Ayarları › Uygulamalar › Anchor Sort › Mobil Veri.
+- **Try again** düğmesine dokun. Bağlantı gelince pencere kendiliğinden kapanır.
 
 ## No Ads (reklamları kaldırma)
 
